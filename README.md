@@ -9,8 +9,6 @@
 ## 🧑‍💻 Sobre Mí
 
 Soy un desarrollador apasionado por construir soluciones eficientes y funcionales.  
-Actualmente trabajo con **Node.js**, bases de datos relacionales y tecnologías web modernas.
-
 Me encanta aprender, mejorar mis habilidades y ampliar mi stack día a día.  
 Cuando no estoy programando, sigo estudiando nuevas herramientas para crecer como profesional.
 
