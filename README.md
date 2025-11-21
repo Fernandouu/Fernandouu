@@ -1,16 +1,65 @@
-## Hi there 👋
+<h1 align="center">👋 ¡Hola! Soy Fernando José Gomez Martínez</h1>
 
-<!--
-**Fernandouu/Fernandouu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Desarrollador Full Stack Junior
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 Sobre Mí
+
+Soy un desarrollador apasionado por construir soluciones eficientes y funcionales.  
+Actualmente trabajo con **Node.js**, bases de datos relacionales y tecnologías web modernas.
+
+Me encanta aprender, mejorar mis habilidades y ampliar mi stack día a día.  
+Cuando no estoy programando, sigo estudiando nuevas herramientas para crecer como profesional.
+
+---
+
+## 🛠️ Stack Actual
+
+**Lenguajes & Backend**
+- Node.js  
+- JavaScript  
+- SQL Server  
+- MySQL  
+
+**Frontend**
+- HTML  
+- Bootstrap  
+
+---
+
+## 📚 Tecnologías que estoy aprendiendo
+
+Estoy expandiendo mi stack para convertirme en un desarrollador más completo:
+
+- Tailwind CSS  
+- React  
+- Angular  
+- Spring   
+
+---
+
+## 🎓 Formación
+
+- Bachillerato Técnico Vocacional en **Desarrollo de Software** ITR.
+- Actualmente ampliando conocimientos en frameworks modernos y arquitectura de software  
+
+---
+
+## 📈 Objetivo Profesional
+
+Seguir creciendo como desarrollador y dominar frameworks modernos para construir aplicaciones completas y escalables.
+
+---
+
+## 🌐 Conectemos
+
+Si deseas colaborar, discutir proyectos o compartir ideas:
+
+📩 **Email:** *fernandogmz2706@gmail.com*  
+
+---
+
+<p align="center">✨ Gracias por visitar mi perfil ✨</p>
